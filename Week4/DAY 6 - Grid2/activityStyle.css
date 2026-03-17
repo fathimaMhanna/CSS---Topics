@@ -1,0 +1,48 @@
+* {
+    border: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+.container {
+    display: grid;
+
+    grid-template-rows: 100px 200px 200px 100px;
+    grid-template-columns: 1fr 2fr 2fr;
+    gap: 10px;
+}
+
+header,footer,aside,.content1,.content2,.content3 {
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header {
+    
+    grid-column: 1/4;
+    background-color: rgb(23, 244, 2);
+}
+
+aside {
+    grid-row: span 2;
+    background-color: rgb(23, 244, 2);
+}
+
+.content1 {
+    grid-column: 2/4;
+    background-color: rgb(23, 244, 2);
+}
+
+.content2 ,.content3{
+    background-color: rgb(23, 244, 2);
+}
+
+
+
+footer {
+    grid-column: span 3;
+    background-color: rgb(23, 244, 2);
+}

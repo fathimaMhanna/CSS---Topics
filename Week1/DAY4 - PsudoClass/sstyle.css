@@ -1,0 +1,108 @@
+a:link {
+    color: chartreuse
+}
+
+a:visited {
+    color: black;
+}
+
+.lnk:link {
+    color: brown;
+}
+
+.lnk:visited {
+    color: blue;
+}
+
+.btn {
+    background-color: blue;
+    border: none;
+    border-color: bisque;
+}
+
+.btn:hover {
+    background-color: green;
+    color: white;
+    border: none;
+    border-color: aqua;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.reset {
+    background-color: red;
+    border: none;
+    border-color: bisque;
+}
+
+/* :hover */
+.reset:hover {
+
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* :active */
+.cont:active {
+    color: yellow;
+}
+
+.can {
+    border: none;
+    background-color: yellow;
+}
+
+/* :active */
+.can:active {
+    color: blueviolet;
+    cursor: pointer;
+    background-color: magenta;
+}
+
+/* :focus */
+input:focus {
+    background-color: aqua;
+    outline: none;
+    border: 2px solid yellow;
+    border-radius: 5px;
+}
+
+/* .para::first-letter */
+.para::first-letter {
+    font-size: 40px;
+    color: black;
+}
+
+/* .para::first-line */
+.para::first-line {
+    font-size: 40px;
+    color: blueviolet;
+}
+
+/* .txt::before */
+/* .txt::before {
+    content: "📖 Read,";
+    color: green;
+    font-size: 20px;
+} */
+
+/* .txt::after */
+.txt::after {
+    content: "✔️ finished";
+}
+
+/* combination of pseudo class ad pseudo elements */
+.txt:hover::before {
+    content: '😂';
+    font-size: 50px;
+}
+
+
+.text::selection{
+    background-color: black;
+    color: yellow;
+}

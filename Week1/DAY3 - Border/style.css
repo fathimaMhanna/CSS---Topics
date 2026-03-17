@@ -1,0 +1,56 @@
+.box {
+    height: 100px;
+    width: 100px;
+    background-color: aquamarine;
+    text-align: center;
+    /* border-width: thin;
+        border-width: thick; */
+    /* border-width: medium; */
+    /* border-style: dashed; */
+    /* border-style: dotted,,,,,,,,,,,,;
+     border-style: double; */
+    /* border-style: solid; */
+
+    /* solid,dashed,dotted ,to draw border*/
+    /* border-color: blue; */
+    /* border: 2px solid blueviolet; */
+    /* short hand method*/
+
+    /* border-radius:10px; */
+    border-top: 3px solid red;
+    border-right: 3px solid yellow;
+    border-bottom: 3px solid green;
+    border-left: 3px solid blue;
+
+    outline: 2px dashed black;
+    /* border-top-left-radius: 30px;
+    border-top-right-radius: 50px;
+    border-bottom-right-radius: 50px;
+    border-bottom-left-radius: 100px; */
+    /* Shorthand method */
+    /* border-radius: 30px 50px 50px 100px; */
+    /* it rounds the top-left and bottom right  */
+
+    /* border-radius: 50px 0px; */
+    box-shadow: 10px 10px 5px gray;
+}
+
+button {
+    /* 
+    background-color: greenyellow;
+    
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-radius: 20px; */
+    /* padding-left: 20px;
+ padding-bottom: 20px;
+ padding-top: 20px;
+ padding-right: 20px; 
+ padding:20px;*/
+    margin-top: 10px;
+
+    border: none;
+
+    padding : 10px 5px ;
+
+
+}

@@ -1,0 +1,12 @@
+.container {
+    display: grid;
+    background-color: aquamarine;
+    /* grid-template-columns: 200px 300px 200px; */
+    /* grid-template-columns: 1fr 1fr 1fr; */
+    /* grid-template-columns:1fr 2fr 1fr; fr is used for  Responsive  layout */
+    /* grid-template-columns: repeat(3, 1fr); */
+    /* for creating same sized columns it created 3 columns with 1 fr */
+    /* grid-template-columns: 200px 300px auto; */
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: 100px 300px;
+}

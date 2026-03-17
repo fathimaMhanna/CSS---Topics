@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: rgb(67, 233, 233);
+    margin-bottom: 3px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+
+.parent {
+    /* height: 100vh;
+     border: 2px solid; */
+    /* width: 100%;
+    margin: 50px;
+    */
+    display: flex;
+    justify-content: center;
+    /* flex-wrap: wrap;
+    gap: 5px; */
+        align-items: center;
+        
+    /*for gap between elements */
+
+}
+
+/* flex direction is used for change elements direction in row or column  */
+
+/* flex-direction: row;
+    flex-direction: row-reverse;
+    flex-direction: column-reverse;
+    flex-direction: column-reverse; */
+
+
+/* justify-content: center;
+         for align in center  */
+
+/* justify-content: flex-end; */
+/* justify-content: flex-start; */
+/* justify-content: space-around; */
+/* justify-content: space-between; */
+/* justify-content: space-evenly; */

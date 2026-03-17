@@ -1,0 +1,42 @@
+/* 1. CSS [attribute] Selector  */
+
+/* [type]{
+    padding: 10px;
+
+    font-size: 17px;
+
+    color: red;
+
+} */
+
+/* 2.CSS [attribute="value"] Selector */
+
+/* [type="email"]{
+
+    padding: 10px;
+
+    font-size: 17px;
+
+    background-color: bisque;
+
+    color: brown;
+
+} */
+
+/* 3. CSS [attribute~="value"] Selector */
+
+/* [title ~= lorem] {
+    font-family: 'Courier New', Courier, monospace;
+
+    font-size: 20px;
+} */
+
+/* 4. CSS [attribute|="value"] Selector: */
+
+[title|=lorem] {
+
+    background-color: bisque;
+
+    color: brown;
+
+}

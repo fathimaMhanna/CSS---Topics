@@ -1,0 +1,16 @@
+body {
+    margin: 20%;
+}
+
+.btn {
+    background-color: blue;
+    padding: 15px;
+    color: white;
+}
+
+.btn:hover {
+    transform: scale(1.2);
+    background-color: red;
+    transform: translateY(35deg);
+    transition: all 1000ms ease;
+}

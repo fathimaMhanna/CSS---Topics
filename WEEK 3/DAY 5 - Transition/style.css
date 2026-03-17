@@ -1,0 +1,20 @@
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: yellow;
+    /* transition-property: background-color; */
+    /* transition-property: all;
+    transition-duration: 1000ms;
+    /* transition-timing-function: ease; */
+    /* transition-timing-function: ease-in; */
+    /* transition-timing-function: ease-in-out; */
+    /* transition-timing-function:ease-out; */
+    /* transition-delay: 0.3s; */
+    transition: all 2000ms steps(3) 0.1s;
+}
+
+.box:hover {
+    width: 200px;
+    background-color: aquamarine;
+    /* border-radius: 100%; */
+}

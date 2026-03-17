@@ -1,0 +1,43 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    grid-template-areas:
+        'hr hr hr hr hr hr ads'
+        'nav at at at at at at'
+        'fr fr fr fr fr fr fr';
+    gap:5px;
+    grid-template-rows: 10vh 80vh 10vh;
+}
+
+.layout div {
+    background-color: lime;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+
+.header {
+    grid-area: hr;
+}
+
+.ads {
+    grid-area: ads;
+}
+
+.nav {
+    grid-area: nav;
+}
+
+.article {
+    grid-area: at;
+}
+
+.footer {
+    grid-area: fr;
+}

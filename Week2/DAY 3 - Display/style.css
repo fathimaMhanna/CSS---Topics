@@ -1,0 +1,38 @@
+/* display: inline used for block element */
+.div{
+    height: 100px;
+    width: 100px;
+    background-color: yellow;
+    display: block;
+}
+.div2{
+    display: none;
+    /* display: inline; */
+    /* visibility: hidden; */
+     height: 100px;
+    width: 100px;
+    background-color: red;
+}
+.span{
+    /* inline-block is used for inline element  */
+    display:inline-block;
+    width: 200px;
+    height: 200px;
+    background-color: rebeccapurple;
+}
+
+
+/* display: none 
+The element is completely removed from the page.
+
+It does not take up any space.
+
+Other elements behave as if it doesn't exist. */
+
+
+/* visibility: hidden; 
+The element becomes invisible.
+
+But it still takes up space.
+
+Layout does NOT change.  */

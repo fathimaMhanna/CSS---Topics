@@ -1,0 +1,75 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.profile-card {
+
+    margin-left: 30px;
+    border: solid gray;
+    height: 500px;
+    width: 350px;
+    align-content: center;
+    border-radius: 10px;
+}
+
+.img-cls {
+    height: 200px;
+    width: 200px;
+    margin-left: 65px;
+}
+
+.line {
+    width: 300px;
+    height: 5px;
+    background-color:darkcyan;
+    margin-left: 20px;
+    margin-top: 20px;
+}
+
+h2 {
+    margin-top: 25px;
+    font-weight: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+}
+
+.role {
+    color: gray;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 25px;
+}
+.text p{
+    font-family:monospace;
+}
+.bio {
+    margin-top: 25px;
+    text-align: center;
+    font-weight: 30px;
+}
+
+.bio::first-letter {
+    font-weight: bold;
+    font-size: x-large;
+}
+
+.bio::selection{
+    color: black;
+    background-color: yellow;
+}
+
+.btn {
+    height: 40px;
+    width: 80px;
+    margin: 40px 0px 40px 130px;
+   text-align: center;
+    color: darkmagenta;
+    border-radius: 5PX;
+    border: 2px solid darkmagenta;
+}
+.btn:hover{
+    cursor: pointer;
+    background-color: blanchedalmond;
+}

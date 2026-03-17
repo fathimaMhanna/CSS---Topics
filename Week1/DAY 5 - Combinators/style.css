@@ -1,0 +1,53 @@
+/* Combinator with Element selector  */
+
+/* Descendant Combinators (space) */
+
+/* div p{
+    color: red;
+    background-color: bisque;
+} */
+
+/* Child Combinators (>) */
+
+/* div > p {
+    color: green;
+    background-color: beige;
+} */
+
+/* General Sibling  Combinator (~) */
+
+/* div ~ p{
+    color:yellow;
+    background-color: black;
+} */
+
+/* Adjacent Sibling Combinators (+) */
+
+/* div + p {
+    color: red;
+} */
+
+
+
+
+/* Combinator with class selector  */
+
+
+
+/* .div1 .para{
+    color: red;
+    background-color: bisque;
+}  */
+
+
+/* .div1 > .para {
+    color: red;
+} */
+
+/* .div1 ~  .para{
+color: blue;
+} */
+
+/* .div1 + .para{
+    color: red;
+} */

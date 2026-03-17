@@ -1,0 +1,14 @@
+input {
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    /* transition-property: all;
+    transition-duration: 1000ms;
+    transition-timing-function: ease;
+    transition-delay: 0.1s; */
+    transition: all 1000ms ease 0.1s;
+}
+input:hover{
+    background-color: green;
+    padding:50px ;
+}

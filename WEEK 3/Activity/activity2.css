@@ -1,0 +1,10 @@
+.box{
+height: 200px;
+width: 200px;
+background-color: aquamarine;
+color: red;
+}
+.box:hover{
+    transform: rotate(180deg);
+    transition: all 1000ms ease 0.1s;
+}

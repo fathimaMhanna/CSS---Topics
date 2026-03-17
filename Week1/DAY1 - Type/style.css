@@ -1,0 +1,68 @@
+/* External CSS */
+
+/* Element Selector  */
+h3 {
+    color: blue;
+    background-color: yellowgreen;
+}
+
+body{
+    background-color: aqua;
+}
+
+/* ID Selector  */
+#text {
+    color: blueviolet;
+    background-color: black;
+    /* margin-top: 50px;
+    margin-bottom: 30px;
+    margin-left: 100px;
+    margin-right: 100px; */
+}
+
+/* Class Selector  */
+.para {
+    background-color: beige;
+    color: brown;
+}
+
+/* Union Selector  */
+* {
+    margin: 0;
+}
+
+
+
+
+h4,
+h5,
+h6 {
+    color: crimson;
+    background-color: darkkhaki;
+    margin: 50px;
+}
+
+
+.live {
+    background-color: bisque;
+}
+
+.live1,
+.live2,
+.live3 {
+    color: rebeccapurple;
+    background-color: bisque;
+}
+.lorem{
+    margin: 10px;
+    color: white;
+    background-color: black;
+}
+.lorem1{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 30px;
+    margin-right: 30px;
+    color: white;
+    background-color: black;
+}

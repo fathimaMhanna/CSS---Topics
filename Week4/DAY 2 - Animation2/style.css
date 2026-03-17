@@ -1,0 +1,33 @@
+body{
+    margin:50px;
+}
+.box {
+    height: 200px;
+    width: 200px;
+    background-color: hotpink;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    position: relative;
+
+
+    /* animation:spin ; */
+    /* animation-duration: 3s;
+    animation-timing-function: ease;
+    animation-delay: 0.2ms;
+    animation-direction:reverse;
+animation-iteration-count: 2; */
+animation: spin 3s ease 0.2s 2 alternate;
+}
+@keyframes spin{
+    from{
+        transform:rotate(0deg);
+    }
+    to{
+        transform:rotate(360deg);
+        background-color: greenyellow;
+        border-radius: 100%;
+        color: black;
+    }
+}

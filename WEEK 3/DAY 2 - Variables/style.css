@@ -1,0 +1,67 @@
+:root {
+    --bg-color: yellowgreen;
+    --colr: blue;
+    --font: 20px;
+    --dis: flex;
+    --just: center;
+    --align: center;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.box {
+    height: 200px;
+    width: 200px;
+    margin: 20px;
+}
+
+.box1 {
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+    /* background-color: yellowgreen;
+    color: blue; */
+    display: var(--dis);
+    justify-content: var(--just);
+    align-items: var(--align);
+    background-color: var(--bg-color);
+    color: var(--colr);
+    font-size: var(--font);
+}
+
+.box2 {
+    display: var(--dis);
+    justify-content: var(--just);
+    align-items: var(--align);
+    /* background-color: yellowgreen;
+    color: blue; */
+    background-color: var(--bg-color);
+    color: var(--colr);
+    font-size: var(--font);
+}
+
+.box3 {
+    display: var(--dis);
+    justify-content: var(--just);
+    align-items: var(--align);
+    /* background-color: yellowgreen;
+    color: blue; */
+    background-color: var(--bg-color);
+    color: var(--colr);
+    font-size: var(--font);
+}
+
+.box4 {
+    display: var(--dis);
+    justify-content: var(--just);
+    align-items: var(--align);
+    /* background-color: yellowgreen;
+    color: blue; */
+    background-color: var(--bg-color);
+    color: var(--colr);
+    font-size: var(--font);
+}
